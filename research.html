@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Research - Haoyang Li</title>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Research projects by Haoyang Li: hybrid Dickson switched-capacitor converters, cryogenic MOSFET mobility extraction, and bandgap reference testing.">
+  <meta name="author" content="Haoyang Li">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Research - Haoyang Li">
+  <meta property="og:description" content="Research projects by Haoyang Li: hybrid Dickson switched-capacitor converters, cryogenic MOSFET mobility extraction, and bandgap reference testing.">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <!-- Apply the saved theme before first paint to avoid a light/dark flash -->
+  <script>
+    (function() {
+      var saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (e) {}
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <link rel="stylesheet" href="assets/css/theme-luka.css">
+  <link rel="stylesheet" href="assets/css/blog.css">
+  <link rel="stylesheet" href="assets/css/custom.css">
+</head>
+
+<body class="theme-luka page-blog">
+
+  <!-- Top Navigation Bar -->
+  <nav class="top-nav">
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="./">Haoyang Li</a>
+      </div>
+      <div class="nav-right">
+        <a class="nav-link active" href="research.html">Research</a>
+        <a class="nav-link" href="projects.html">Projects</a>
+        <a class="nav-link" href="coursework.html">Coursework</a>
+        <a class="nav-link" href="work.html">CV</a>
+        <button id="themeToggle" class="theme-toggle" title="Toggle theme" aria-label="Toggle theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="blog-main">
+    <article class="post">
+      <a class="post-back" href="./"><i class="fa-solid fa-arrow-left"></i> Home</a>
+      <header class="post-header">
+        <h1 class="post-title">Research</h1>
+        <p class="page-intro">Earlier research projects and experimental results.</p>
+      </header>
+      <div class="prose">
+
+        <section class="entry">
+          <h2 class="entry-title">Analysis and Design of 48V-12V Hybrid Dickson Switched-Capacitor Converter for Split-Phase Control</h2>
+          <p class="entry-meta"><span>November 2024 – March 2025</span><span>·</span><span>Berkeley, CA, USA</span></p>
+          <p>Undergraduate Researcher under Prof. <a href="https://www2.eecs.berkeley.edu/Faculty/Homepages/pilawa.html">Robert Pilawa-Podgurski</a> at <a href="https://pilawa-group.berkeley.edu/">Pilawa Research Group</a>.</p>
+          <h4>Introduction</h4>
+          <p>Hybrid switched-capacitor converters have become increasingly popular in both academia and industry, as the addition of an inductor can reduce charge-sharing loss in traditional switched-capacitor converters, achieving superior efficiency while maintaining high power density. Among various topologies, the Dickson topology is particularly favored due to its ability to achieve the theoretical minimum switch voltage stress. However, based on calculations, to achieve complete soft-charging in a 4:1 Dickson converter (to eliminate transient current), the flying capacitor C2 would need to be infinitely large, which is clearly impractical. To address this limitation, 4-phase split-phase control was developed. Later, a 3-phase split-phase control scheme was proposed by Nagesh (the PhD student I worked with), along with several other advanced control techniques.</p>
+          <h4>My responsibility</h4>
+          <p>I conducted comprehensive simulations in LTSpice and PLECS to analyze soft-charging behavior, 4-phase and 3-phase split-phase control schemes, topology trade-offs, and design optimizations for hybrid switched-capacitor converters. Following the simulation phase, I designed a test board for a 48V-12V hybrid Dickson switched-capacitor converter to experimentally validate split-phase and other advanced control techniques, with particular attention to modularity and testability, enabling flexible validation of split-phase and other advanced control techniques.</p>
+          <figure class="figure-pair">
+            <div class="figure-images">
+              <img src="assets/img/research/pcb-top.jpg" alt="Top view of the PCB (1)" loading="lazy">
+              <img src="assets/img/research/pcb-top1.jpg" alt="Top view of the PCB (2)" loading="lazy">
+            </div>
+            <figcaption>Top view of the PCB</figcaption>
+          </figure>
+          <figure class="figure-pair">
+            <div class="figure-images">
+              <img src="assets/img/research/pcb-bottom.jpg" alt="Bottom view of the PCB (1)" loading="lazy">
+              <img src="assets/img/research/pcb-bottom1.jpg" alt="Bottom view of the PCB (2)" loading="lazy">
+            </div>
+            <figcaption>Bottom view of the PCB</figcaption>
+          </figure>
+        </section>
+
+        <section class="entry">
+          <h2 class="entry-title">A New Y-function MOSFET Mobility Extraction Method at Cryogenic Temperatures</h2>
+          <p class="entry-meta"><span>October 2023 – June 2024</span><span>·</span><span>Shenzhen, Guangdong, China</span></p>
+          <p>Undergraduate Researcher advised by Prof. Kai Chen at <a href="https://sme.sustech.edu.cn/en/">School of Microelectronics</a>.</p>
+          <h4>Introduction</h4>
+          <p>Mobility is an essential parameter of MOSFET behaviour. It is usually extracted from the C-V curve. Researchers have proposed a method called the Y-function method to extract mobility from the I-V curve directly. This is more valuable at cryogenic temperatures, because it is harder to do measurements at cryogenic temperatures. However, a MOSFET behaves differently at cryogenic temperatures than at room temperature; in particular, Coulomb scattering becomes dominant at low temperatures. So we added another fit parameter &theta;<sub>3</sub> to account for Coulomb scattering, so that the method is valid from room temperature all the way down to 4 K.</p>
+          <h4>My responsibility</h4>
+          <p>I studied the physical effects of cryogenic temperatures on the changes in channel carrier mobility, and read related papers about different extraction methods of channel mobility. I derived the equations to extract different parameters, including threshold voltage, low-field mobility, effective mobility, and the first, second, and third degradation coefficients. I used MATLAB to process MOSFET I-V data, perform computational analysis, apply linear fitting, and adjust fitting parameters to ultimately obtain the desired parameters.</p>
+          <figure class="figure-pair">
+            <div class="figure-images">
+              <img src="assets/img/research/nmos-mobility.png" alt="Extracted NMOS effective mobility vs. gate voltage" loading="lazy">
+              <img src="assets/img/research/pmos-mobility.png" alt="Extracted PMOS effective mobility vs. gate voltage" loading="lazy">
+            </div>
+            <figcaption>Extracted NMOS and PMOS effective mobility vs. V<sub>G</sub> from 300 K to 4 K</figcaption>
+          </figure>
+        </section>
+
+        <section class="entry">
+          <h2 class="entry-title">Bandgap Reference Circuit Testing</h2>
+          <p class="entry-meta"><span>June – July 2024</span><span>·</span><span>SUSTech</span><span>·</span><span>Advised by Prof. Junmin Jiang</span></p>
+          <p>I tested the operational amplifier and ADC blocks and used a Raspberry Pi to generate PWM signals for chip heating during testing.</p>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      &copy; 2026 Haoyang Li. All rights reserved.
+      <br>
+      <span class="template-credit"><a href="https://github.com/wzsyyh/luka-homepage-template">Luka Homepage Template</a> by <a href="https://wzsyyh.github.io/">Yuheng Yang</a></span>
+    </p>
+  </footer>
+
+  <script src="assets/js/theme.js"></script>
+
+</body>
+
+</html>

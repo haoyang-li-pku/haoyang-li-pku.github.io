@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Projects - Haoyang Li</title>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Design projects by Haoyang Li: Wi-Fi 6 baseband PGA and filter, PV MPPT buck converter, LCD driver amplifier, and FPGA Tetris.">
+  <meta name="author" content="Haoyang Li">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects - Haoyang Li">
+  <meta property="og:description" content="Design projects by Haoyang Li: Wi-Fi 6 baseband PGA and filter, PV MPPT buck converter, LCD driver amplifier, and FPGA Tetris.">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <!-- Apply the saved theme before first paint to avoid a light/dark flash -->
+  <script>
+    (function() {
+      var saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (e) {}
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <link rel="stylesheet" href="assets/css/theme-luka.css">
+  <link rel="stylesheet" href="assets/css/blog.css">
+  <link rel="stylesheet" href="assets/css/custom.css">
+</head>
+
+<body class="theme-luka page-blog">
+
+  <!-- Top Navigation Bar -->
+  <nav class="top-nav">
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="./">Haoyang Li</a>
+      </div>
+      <div class="nav-right">
+        <a class="nav-link" href="research.html">Research</a>
+        <a class="nav-link active" href="projects.html">Projects</a>
+        <a class="nav-link" href="coursework.html">Coursework</a>
+        <a class="nav-link" href="work.html">CV</a>
+        <button id="themeToggle" class="theme-toggle" title="Toggle theme" aria-label="Toggle theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="blog-main">
+    <article class="post">
+      <a class="post-back" href="./"><i class="fa-solid fa-arrow-left"></i> Home</a>
+      <header class="post-header">
+        <h1 class="post-title">Design Projects</h1>
+        <p class="page-intro">Course design projects at UC Berkeley and SUSTech.</p>
+      </header>
+      <div class="prose">
+
+        <section class="entry">
+          <h2 class="entry-title">Fully Integrated WiFi6 Baseband Programmable Gain Amplifier (PGA) + Low-Pass Filter Design</h2>
+          <p class="entry-meta"><span>March 2025 – May 2025</span><span>·</span><span>Berkeley, CA</span></p>
+          <p class="entry-links"><a href="https://drive.google.com/file/d/1DtkMYvH-haHz23a7-Uz9gxpk8Jtzwgf-/view?usp=drive_link"><i class="fa-solid fa-file-lines"></i>Report</a></p>
+          <ul>
+            <li>EE 240B Advanced Analog IC Design course taught by Prof. <a href="https://www2.eecs.berkeley.edu/Faculty/Homepages/osama.html">Osama Shana'a</a>, IEEE Fellow, adjunct professor in UC Berkeley EECS, and Senior Director at MediaTek.</li>
+            <li>Developed a fully integrated PGA and low-pass filter targeting 10 MHz and 20 MHz WiFi6 baseband channels.</li>
+            <li>15 specifications in total, including 3dB-bandwidth, voltage gain (0dB-14dB), gain step (2dB), filter rejection, noise, linearity (P1dB, IM3), DC offset, settling time, shutdown leakage current, common-mode input/output voltage, and minimized power consumption.</li>
+            <li>Incorporated common-mode feedback for a robust DC operating point.</li>
+            <li>Packaged using a 28-pin QFN. Assigned pin functions and designed the SPI interface.</li>
+            <li>All specs are met under nominal operating points, and most of them are met over PVT.</li>
+          </ul>
+        </section>
+
+        <section class="entry">
+          <h2 class="entry-title">Design and Test of Synchronous Buck Converter for Photovoltaic (PV) Maximum Power Point Tracking (MPPT)</h2>
+          <p class="entry-meta"><span>March 2025 – May 2025</span><span>·</span><span>Berkeley, CA</span></p>
+          <p class="entry-links"><a href="https://drive.google.com/file/d/19XA2G8EYEd_2HZqa5-ctftzNdY3sw9gL/view?usp=drive_link"><i class="fa-solid fa-file-lines"></i>Report</a></p>
+          <ul>
+            <li>EE 113B Power Electronics Design course taught by Prof. <a href="https://www2.eecs.berkeley.edu/Faculty/Homepages/boles.html">Jessica Boles</a>, EECS, UC Berkeley.</li>
+            <li>Designed and laid out a synchronous buck converter in Altium Designer for photovoltaic maximum power point tracking (MPPT) applications.</li>
+            <li>Built and validated a loss model including switching, conduction, winding, and core losses.</li>
+            <li>Sized components for ripple specs and hand-wound a custom inductor.</li>
+            <li>Assembled, debugged, and tested hardware across operating conditions.</li>
+            <li>Implemented a closed-loop MPPT algorithm (Perturb and Observe) using a TI C2000 microcontroller.</li>
+          </ul>
+          <figure class="figure-pair">
+            <div class="figure-images">
+              <img src="assets/img/projects/mppt-pcb.jpg" alt="Custom designed MPPT buck converter PCB" loading="lazy">
+              <img src="assets/img/projects/mppt-testbench.jpg" alt="Testbench setup" loading="lazy">
+            </div>
+            <figcaption>Custom designed MPPT buck converter PCB (left) and testbench setup (right)</figcaption>
+          </figure>
+        </section>
+
+        <section class="entry">
+          <h2 class="entry-title">Analysis and Design of LCD Driver Amplifier</h2>
+          <p class="entry-meta"><span>November 2024 – December 2024</span><span>·</span><span>Berkeley, CA</span></p>
+          <ul>
+            <li>EE 140 Analog Integrated Circuits course taught by Prof. <a href="https://www2.eecs.berkeley.edu/Faculty/Homepages/rikky.html">Rikky Muller</a>, EECS, UC Berkeley.</li>
+            <li>Designed a two-stage amplifier (telescopic cascode &amp; Class AB) with high gain and high output swing.</li>
+            <li>Implemented in Cadence Virtuoso with a 45nm CMOS process.</li>
+            <li>Sized transistors using the g<sub>m</sub>/I<sub>D</sub> methodology.</li>
+          </ul>
+        </section>
+
+        <section class="entry">
+          <h2 class="entry-title">Implementing the Tetris Game on FPGA Using the Verilog HDL Programming Language</h2>
+          <p class="entry-meta"><span>November 2023 – January 2024</span><span>·</span><span>Shenzhen, China</span></p>
+          <ul>
+            <li>Digital Integrated Circuits course taught by Prof. Fengwei An, School of Microelectronics, SUSTech.</li>
+            <li>Implemented the Tetris game on an FPGA using Verilog, including features such as game start and pause, block falling, left/right movement, rotation, line clearing, and score display.</li>
+            <li>Modularized the testbench (including IP Core and PLL verification) and validated basic functionality through simulation.</li>
+            <li>Successfully validated key functionalities on the FPGA, ensuring system reliability.</li>
+          </ul>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      &copy; 2026 Haoyang Li. All rights reserved.
+      <br>
+      <span class="template-credit"><a href="https://github.com/wzsyyh/luka-homepage-template">Luka Homepage Template</a> by <a href="https://wzsyyh.github.io/">Yuheng Yang</a></span>
+    </p>
+  </footer>
+
+  <script src="assets/js/theme.js"></script>
+
+</body>
+
+</html>
