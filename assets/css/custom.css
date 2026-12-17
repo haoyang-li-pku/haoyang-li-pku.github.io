@@ -13,8 +13,14 @@ body.theme-luka .project-name {
   color: var(--luka-heading);
 }
 
-body.theme-luka #education .exp-list {
+body.theme-luka #education .exp-list,
+body.theme-luka #experience .exp-list {
   gap: 22px;
+}
+
+/* Experience timeline: no connector below the last entry */
+body.theme-luka #experience .exp-list.timeline > .experience-item:last-child::after {
+  display: none;
 }
 
 body.theme-luka .more-link {

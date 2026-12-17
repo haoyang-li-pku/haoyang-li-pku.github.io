@@ -181,12 +181,11 @@
         </div>
       </div>
 
-      <!-- Research Experience: the first entry is always visible, the ones inside
-           .exp-more are hidden behind the "Show more" button. -->
+      <!-- Research Experience: all entries are shown -->
       <div class="section" id="experience">
         <h2 class="section-title">Research Experience</h2>
         <div class="section-body">
-          <div class="exp-list timeline collapsed" id="expList">
+          <div class="exp-list timeline">
 
             <div class="experience-item">
               <img src="assets/img/logos/ucb.png" alt="UC Berkeley seal" class="institution-logo" loading="lazy">
@@ -198,37 +197,26 @@
               </div>
             </div>
 
-            <div class="exp-more" id="expMore">
-              <div class="exp-more-inner">
+            <div class="experience-item">
+              <img src="assets/img/logos/sustech.jpg" alt="SUSTech logo" class="institution-logo" loading="lazy">
+              <div class="experience-content">
+                <p class="exp-title">School of Microelectronics · SUSTech</p>
+                <p class="exp-detail">With Prof. Kai Chen, I developed a method for extracting MOSFET mobility from I–V data down to 4 K.</p>
+                <p class="exp-period">2023 – 2024</p>
+              </div>
+            </div>
 
-                <div class="experience-item">
-                  <img src="assets/img/logos/sustech.jpg" alt="SUSTech logo" class="institution-logo" loading="lazy">
-                  <div class="experience-content">
-                    <p class="exp-title">School of Microelectronics · SUSTech</p>
-                    <p class="exp-detail">With Prof. Kai Chen, I developed a method for extracting MOSFET mobility from I–V data down to 4 K.</p>
-                    <p class="exp-period">2023 – 2024</p>
-                  </div>
-                </div>
-
-                <div class="experience-item">
-                  <img src="assets/img/logos/sustech.jpg" alt="SUSTech logo" class="institution-logo" loading="lazy">
-                  <div class="experience-content">
-                    <p class="exp-title">Bandgap Reference Circuit Testing · SUSTech</p>
-                    <p class="exp-detail">I tested the operational amplifier and ADC blocks and used a Raspberry Pi to generate PWM signals for chip heating during testing.</p>
-                    <p class="exp-detail"><em>Advisor:</em> Prof. Junmin Jiang</p>
-                    <p class="exp-period">Jun – Jul 2024</p>
-                  </div>
-                </div>
-
+            <div class="experience-item">
+              <img src="assets/img/logos/sustech.jpg" alt="SUSTech logo" class="institution-logo" loading="lazy">
+              <div class="experience-content">
+                <p class="exp-title">Bandgap Reference Circuit Testing · SUSTech</p>
+                <p class="exp-detail">I tested the operational amplifier and ADC blocks and used a Raspberry Pi to generate PWM signals for chip heating during testing.</p>
+                <p class="exp-detail"><em>Advisor:</em> Prof. Junmin Jiang</p>
+                <p class="exp-period">Jun – Jul 2024</p>
               </div>
             </div>
 
           </div>
-
-          <button class="exp-toggle" id="expToggle" type="button" aria-expanded="false" aria-controls="expMore">
-            <span class="exp-toggle-label">Show more</span>
-            <i class="fa-solid fa-chevron-down"></i>
-          </button>
 
           <p class="more-link"><a href="research.html">Earlier research and experimental results <i class="fa-solid fa-arrow-right"></i></a></p>
         </div>
@@ -332,25 +320,6 @@
       } else {
         sections.forEach(function(el) {
           el.classList.add('visible');
-        });
-      }
-
-      // Experience: only the latest entry is shown until expanded
-      const expList = document.getElementById('expList');
-      const expToggle = document.getElementById('expToggle');
-      if (expList && expToggle) {
-        const expLabel = expToggle.querySelector('.exp-toggle-label');
-        const expHiddenCount = expList.querySelectorAll('.exp-more .experience-item').length;
-
-        function setExpanded(expanded) {
-          expList.classList.toggle('collapsed', !expanded);
-          expToggle.setAttribute('aria-expanded', expanded);
-          expLabel.textContent = expanded ? 'Show less' : 'Show ' + expHiddenCount + ' more';
-        }
-
-        setExpanded(false);
-        expToggle.addEventListener('click', () => {
-          setExpanded(expList.classList.contains('collapsed'));
         });
       }
 
