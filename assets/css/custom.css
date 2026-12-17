@@ -38,6 +38,49 @@ body.theme-luka .institution-logo {
   border-radius: 50%;
 }
 
+/* --- Home: honors (title, issuer, year on the right) --- */
+body.theme-luka .awards-grid {
+  gap: 16px;
+}
+
+body.theme-luka .award-item {
+  align-items: flex-start;
+  gap: 14px;
+}
+
+body.theme-luka .award-icon {
+  width: 20px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--luka-accent);
+}
+
+body.theme-luka .award-text {
+  flex: 1;
+  min-width: 0;
+}
+
+body.theme-luka .award-text strong {
+  display: block;
+  font-weight: 600;
+  color: var(--luka-heading);
+}
+
+body.theme-luka .award-org {
+  display: block;
+  font-size: 14px;
+  color: var(--luka-secondary);
+}
+
+body.theme-luka .award-year {
+  flex-shrink: 0;
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--luka-secondary);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
 /* --- Home: photos --- */
 body.theme-luka .photo-grid {
   display: grid;
