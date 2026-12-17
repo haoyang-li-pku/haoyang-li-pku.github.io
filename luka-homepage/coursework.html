@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Coursework - Haoyang Li</title>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Coursework of Haoyang Li at UC Berkeley and SUSTech, with grades, professors, and semesters.">
+  <meta name="author" content="Haoyang Li">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Coursework - Haoyang Li">
+  <meta property="og:description" content="Coursework of Haoyang Li at UC Berkeley and SUSTech, with grades, professors, and semesters.">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <!-- Apply the saved theme before first paint to avoid a light/dark flash -->
+  <script>
+    (function() {
+      var saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (e) {}
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <link rel="stylesheet" href="assets/css/theme-luka.css">
+  <link rel="stylesheet" href="assets/css/blog.css">
+  <link rel="stylesheet" href="assets/css/custom.css">
+</head>
+
+<body class="theme-luka page-blog">
+
+  <!-- Top Navigation Bar -->
+  <nav class="top-nav">
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="./">Haoyang Li</a>
+      </div>
+      <div class="nav-right">
+        <a class="nav-link" href="research.html">Research</a>
+        <a class="nav-link" href="projects.html">Projects</a>
+        <a class="nav-link active" href="coursework.html">Coursework</a>
+        <a class="nav-link" href="work.html">CV</a>
+        <button id="themeToggle" class="theme-toggle" title="Toggle theme" aria-label="Toggle theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="blog-main">
+    <article class="post">
+      <a class="post-back" href="./"><i class="fa-solid fa-arrow-left"></i> Home</a>
+      <header class="post-header">
+        <h1 class="post-title">Coursework</h1>
+        <p class="page-intro">Classes at UC Berkeley and SUSTech.</p>
+      </header>
+      <div class="prose">
+
+        <section class="entry">
+          <h2 class="entry-title">Classes by Category</h2>
+          <p>Filter the classes I've taken by topic. For a complete list with grades, professors, and semesters, see <a href="#complete">below</a>. My official transcripts are available from <a href="assets/cv/Transcript_SUSTech.pdf">SUSTech</a> and <a href="assets/cv/Transcript_Berkeley.pdf">UC Berkeley</a>.</p>
+          <div class="filter-chips" role="group" aria-label="Filter classes">
+            <button class="filter-chip active" type="button" data-filter="all" aria-pressed="true">All Classes</button>
+            <button class="filter-chip" type="button" data-filter="ic" aria-pressed="false">IC</button>
+            <button class="filter-chip" type="button" data-filter="ee" aria-pressed="false">EE</button>
+            <button class="filter-chip" type="button" data-filter="cs" aria-pressed="false">CS</button>
+            <button class="filter-chip" type="button" data-filter="ma" aria-pressed="false">Math</button>
+            <button class="filter-chip" type="button" data-filter="ph" aria-pressed="false">Physics</button>
+          </div>
+          <ul class="course-codes" id="courseCodes">
+            <li data-cat="ic ee">EE 240B</li>
+            <li data-cat="ee">EE 113B</li>
+            <li data-cat="ic ee">EE 140</li>
+            <li data-cat="ee">EE 113</li>
+            <li data-cat="cs">CS 61C</li>
+            <li data-cat="ic ee">SME 201</li>
+            <li data-cat="ee">SME 206</li>
+            <li data-cat="ic ee">SME 318</li>
+            <li data-cat="ic ee">SME 319</li>
+            <li data-cat="ic ee">SME 202</li>
+            <li data-cat="ic ee">SME 203</li>
+            <li data-cat="ic ee">SME 204</li>
+            <li data-cat="ee ph">SME 205</li>
+            <li data-cat="ic ee">SME 5027</li>
+            <li data-cat="">GE 2100</li>
+            <li data-cat="ee">EE 104</li>
+            <li data-cat="ic ee">SME 102</li>
+            <li data-cat="cs">CS 111</li>
+            <li data-cat="ma">MA 127</li>
+            <li data-cat="ph">PHY 106</li>
+            <li data-cat="ma">MA 113</li>
+            <li data-cat="ma">MA 117</li>
+            <li data-cat="ph">PHY 105</li>
+          </ul>
+        </section>
+
+        <section class="entry" id="complete">
+          <h2 class="entry-title">Complete Coursework</h2>
+          <p>Here's a full listing of all my coursework, including associated grades, professors, and semesters.</p>
+          <div class="table-scroll">
+          <table class="course-table">
+            <thead>
+              <tr><th>Course</th><th>Topics</th><th>Grade</th><th>Professor</th></tr>
+            </thead>
+            <tbody>
+              <tr class="term"><th colspan="4">UC Berkeley · Spring 2025</th></tr>
+              <tr><td class="code"><a href="https://www2.eecs.berkeley.edu/Courses/EE240B/" target="_blank" rel="noopener">EE 240B</a></td><td>Advanced Analog Integrated Circuits</td><td class="grade">A</td><td>Osama Shana'a</td></tr>
+              <tr><td class="code"><a href="https://www2.eecs.berkeley.edu/Courses/EE113B/" target="_blank" rel="noopener">EE 113B</a></td><td>Power Electronics Design</td><td class="grade">A</td><td>Jessica Boles</td></tr>
+              <tr class="term"><th colspan="4">UC Berkeley · Fall 2024</th></tr>
+              <tr><td class="code"><a href="https://www2.eecs.berkeley.edu/Courses/EE140/" target="_blank" rel="noopener">EE 140</a></td><td>Linear Integrated Circuits (Analog Integrated Circuits)</td><td class="grade">A</td><td>Rikky Muller</td></tr>
+              <tr><td class="code"><a href="https://www2.eecs.berkeley.edu/Courses/EE113/" target="_blank" rel="noopener">EE 113</a></td><td>Power Electronics</td><td class="grade">A</td><td>Jessica Boles</td></tr>
+              <tr><td class="code"><a href="https://www2.eecs.berkeley.edu/Courses/CS61C/" target="_blank" rel="noopener">CS 61C</a></td><td>Great Ideas in Computer Architecture (Machine Structures)</td><td class="grade">A</td><td>Dan Garcia</td></tr>
+              <tr class="term"><th colspan="4">SUSTech · Spring 2024</th></tr>
+              <tr><td class="code">SME 201</td><td>Analog Integrated Circuits (mostly about BJT)</td><td class="grade">A</td><td>Xiaohu Fang</td></tr>
+              <tr><td class="code">SME 206</td><td>Signals and Systems</td><td class="grade">A+</td><td>Jiamin Li</td></tr>
+              <tr><td class="code">SME 318</td><td>Introduction to MEMS and NEMS</td><td class="grade">A</td><td>Fei Wang</td></tr>
+              <tr><td class="code">SME 319</td><td>Fundamentals of Semiconductor for Devices and Packing</td><td class="grade">A</td><td>Huaiyu Ye</td></tr>
+              <tr class="term"><th colspan="4">SUSTech · Fall 2023</th></tr>
+              <tr><td class="code">SME 202</td><td>Digital Integrated Circuits</td><td class="grade">A</td><td>Fengwei An</td></tr>
+              <tr><td class="code">SME 203</td><td>Semiconductor Material Physics</td><td class="grade">A</td><td>Yida Li</td></tr>
+              <tr><td class="code">SME 204</td><td>Semiconductor Device</td><td class="grade">A+</td><td>Feichi Zhou</td></tr>
+              <tr><td class="code">SME 205</td><td>Electromagnetic Field and Electromagnetic Wave</td><td class="grade">A+</td><td>Yi Li</td></tr>
+              <tr><td class="code">SME 5027</td><td>Si-based Quantum Computing Cryogenic CMOS</td><td class="grade">A</td><td>Kai Chen</td></tr>
+              <tr><td class="code">GE 2100</td><td>Marketing</td><td class="grade">A+</td><td>Jie Wang</td></tr>
+              <tr class="term"><th colspan="4">SUSTech · Spring 2023</th></tr>
+              <tr><td class="code">EE 104</td><td>Fundamentals of Electric Circuits</td><td class="grade">A</td><td>Jun Ma</td></tr>
+              <tr><td class="code">SME 102</td><td>Fundamentals of Microelectronics and Integrated Circuit</td><td class="grade">A+</td><td>Yuanjing Lin</td></tr>
+              <tr><td class="code">CS 111</td><td>Introduction to C Programming</td><td class="grade">A</td><td>Zhenguo Zhang</td></tr>
+              <tr><td class="code">MA 127</td><td>Calculus II</td><td class="grade">A+</td><td>Yongxia Hua</td></tr>
+              <tr><td class="code">PHY 106</td><td>College Physics II</td><td class="grade">A</td><td>Yuanzhen Chen</td></tr>
+              <tr class="term"><th colspan="4">SUSTech · Fall 2022</th></tr>
+              <tr><td class="code">MA 113</td><td>Linear Algebra</td><td class="grade">A</td><td>Yan Yang</td></tr>
+              <tr><td class="code">MA 117</td><td>Calculus I</td><td class="grade">A</td><td>Yongxia Hua</td></tr>
+              <tr><td class="code">PHY 105</td><td>College Physics I</td><td class="grade">A</td><td>Liusuo Wu</td></tr>
+            </tbody>
+          </table>
+          </div>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      &copy; 2026 Haoyang Li. All rights reserved.
+      <br>
+      <span class="template-credit"><a href="https://github.com/wzsyyh/luka-homepage-template">Luka Homepage Template</a> by <a href="https://wzsyyh.github.io/">Yuheng Yang</a></span>
+    </p>
+  </footer>
+
+  <script src="assets/js/theme.js"></script>
+  <script>
+    (function() {
+      var chips = document.querySelectorAll('.filter-chip');
+      var codes = document.querySelectorAll('#courseCodes li');
+      chips.forEach(function(chip) {
+        chip.addEventListener('click', function() {
+          var f = chip.dataset.filter;
+          chips.forEach(function(c) {
+            var on = c === chip;
+            c.classList.toggle('active', on);
+            c.setAttribute('aria-pressed', on);
+          });
+          codes.forEach(function(li) {
+            li.hidden = !(f === 'all' || li.dataset.cat.split(' ').indexOf(f) > -1);
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+
+</html>

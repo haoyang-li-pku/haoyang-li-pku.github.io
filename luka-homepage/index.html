@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Haoyang Li 李昊阳 · Integrated Circuits</title>
+
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Haoyang Li is a PhD student at Peking University working on high-speed wireline circuits, clocking, and die-to-die interfaces.">
+  <meta name="keywords" content="Haoyang Li, 李昊阳, Peking University, SerDes, clocking, die-to-die, chiplet, wireline">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Haoyang Li · Integrated Circuits">
+  <meta property="og:description" content="Research in high-speed SerDes, clocking, and chiplet interfaces.">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <!-- Apply the saved theme before first paint to avoid a light/dark flash -->
+  <script>
+    (function() {
+      var saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (e) {}
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <link rel="stylesheet" href="assets/css/theme-luka.css">
+  <link rel="stylesheet" href="assets/css/custom.css">
+</head>
+
+<body class="theme-luka">
+
+  <!-- Top Navigation Bar -->
+  <nav class="top-nav">
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="./">Haoyang Li</a>
+      </div>
+      <div class="nav-right">
+        <a class="nav-link" href="research.html">Research</a>
+        <a class="nav-link" href="projects.html">Projects</a>
+        <a class="nav-link" href="assets/cv/CV_HaoyangLi.pdf" target="_blank" rel="noopener">CV</a>
+        <button id="themeToggle" class="theme-toggle" title="Toggle theme" aria-label="Toggle theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="wrapper">
+    <!-- Sidebar / Header -->
+    <header class="sidebar">
+      <div class="profile-card">
+        <a class="image avatar"><img src="assets/img/avatar.webp" alt="Portrait of Haoyang Li" width="200" height="200" fetchpriority="high"></a>
+
+        <h1 class="site-name">Haoyang Li</h1>
+        <p class="site-name-cn" lang="zh-CN">李昊阳</p>
+
+        <p class="site-tagline">
+          <span>PhD Student in Integrated Circuits</span>
+          <span>Peking University</span>
+        </p>
+
+        <div class="social-icons">
+          <a href="mailto:haoyangli@berkeley.edu" title="Email" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/haoyang-li-hyli/" title="LinkedIn" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <a href="https://drive.google.com/file/d/1_68y3zOSsR-hu5B_geNLd4Y8KyTo-L5g/view?usp=drive_link" title="WeChat" aria-label="WeChat">
+            <i class="fa-brands fa-weixin"></i>
+          </a>
+          <a href="assets/cv/CV_HaoyangLi.pdf" title="CV" aria-label="CV">
+            <i class="fa-solid fa-file-lines"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Section nav: each link must match the id of a .section below -->
+      <nav class="side-nav" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Research Experience</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#awards">Honors</a>
+        <a href="#photos">Photos</a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <section class="content">
+
+      <!-- About Me -->
+      <div class="section" id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="section-body">
+          <p>I’m <strong>Haoyang Li</strong>, a PhD student in the School of Integrated Circuits at Peking University, advised by Prof. <a href="https://ieeexplore.ieee.org/author/37070521300"><strong>Weixin Gai</strong></a>.</p>
+
+          <p>I design analog and mixed-signal circuits for high-speed wireline links. My current work focuses on clock generation and distribution for SerDes and chiplet interfaces.</p>
+
+          <div class="cv-row">
+            <a class="btn-cv" href="assets/cv/CV_HaoyangLi.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down"></i> Download my CV</a>
+            <a href="work.html">Academic transcripts</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Current Research -->
+      <div class="section" id="research">
+        <h2 class="section-title">Current Research</h2>
+        <div class="section-body">
+          <div class="project-grid">
+
+            <div class="project-card featured">
+              <div class="project-head">
+                <h3 class="project-name">Clocking for SBD Links</h3>
+              </div>
+              <p class="project-desc">I design the clock path for a 64-Gb/s/wire single-ended simultaneous bidirectional (SBD) die-to-die link in a FinFET process. My work covers 16-GHz half-rate clock distribution across lanes, reliable divider phase alignment at startup, and TX/RX lane-to-lane skew calibration to support echo and crosstalk cancellation.</p>
+            </div>
+
+            <div class="project-card featured">
+              <div class="project-head">
+                <h3 class="project-name">Clocking for TSV Links</h3>
+              </div>
+              <p class="project-desc">I design the 16 GHz half-rate clock path for TSV links, focusing on clock distribution, clock forwarding, and deskew.</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div class="section" id="education">
+        <h2 class="section-title">Education</h2>
+        <div class="section-body">
+          <div class="exp-list">
+
+            <div class="experience-item">
+              <img src="assets/img/logos/pku.png" alt="Peking University logo" class="institution-logo" loading="lazy">
+              <div class="experience-content">
+                <p class="exp-title">Peking University</p>
+                <p class="exp-detail">PhD student in Integrated Circuits</p>
+                <p class="exp-period">2026 – Present</p>
+              </div>
+            </div>
+
+            <div class="experience-item">
+              <img src="assets/img/logos/sustech.jpg" alt="SUSTech logo" class="institution-logo" loading="lazy">
+              <div class="experience-content">
+                <p class="exp-title">Southern University of Science and Technology</p>
+                <p class="exp-detail">BEng in Microelectronics · GPA 3.94/4.00 · Rank 1/127</p>
+                <p class="exp-period">2022 – 2026</p>
+              </div>
+            </div>
+
+            <div class="experience-item">
+              <img src="assets/img/logos/ucb.png" alt="UC Berkeley seal" class="institution-logo" loading="lazy">
+              <div class="experience-content">
+                <p class="exp-title">University of California, Berkeley</p>
+                <p class="exp-detail">Visiting student in EECS · GPA 4.00/4.00</p>
+                <p class="exp-period">2024 – 2025</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Research Experience: the first entry is always visible, the ones inside
+           .exp-more are hidden behind the "Show more" button. -->
+      <div class="section" id="experience">
+        <h2 class="section-title">Research Experience</h2>
+        <div class="section-body">
+          <div class="exp-list timeline collapsed" id="expList">
+
+            <div class="experience-item">
+              <img src="assets/img/logos/ucb.png" alt="UC Berkeley seal" class="institution-logo" loading="lazy">
+              <div class="experience-content">
+                <p class="exp-title">Pilawa Research Group · UC Berkeley</p>
+                <p class="exp-detail">I studied split-phase control and designed a test board for a 48 V–12 V hybrid Dickson converter.</p>
+                <p class="exp-detail"><em>Advisor:</em> Prof. Robert Pilawa-Podgurski</p>
+                <p class="exp-period">2024 – 2025</p>
+              </div>
+            </div>
+
+            <div class="exp-more" id="expMore">
+              <div class="exp-more-inner">
+
+                <div class="experience-item">
+                  <img src="assets/img/logos/sustech.jpg" alt="SUSTech logo" class="institution-logo" loading="lazy">
+                  <div class="experience-content">
+                    <p class="exp-title">School of Microelectronics · SUSTech</p>
+                    <p class="exp-detail">With Prof. Kai Chen, I developed a method for extracting MOSFET mobility from I–V data down to 4 K.</p>
+                    <p class="exp-period">2023 – 2024</p>
+                  </div>
+                </div>
+
+                <div class="experience-item">
+                  <img src="assets/img/logos/sustech.jpg" alt="SUSTech logo" class="institution-logo" loading="lazy">
+                  <div class="experience-content">
+                    <p class="exp-title">Bandgap Reference Circuit Testing · SUSTech</p>
+                    <p class="exp-detail">I tested the operational amplifier and ADC blocks and used a Raspberry Pi to generate PWM signals for chip heating during testing.</p>
+                    <p class="exp-detail"><em>Advisor:</em> Prof. Junmin Jiang</p>
+                    <p class="exp-period">Jun – Jul 2024</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+
+          <button class="exp-toggle" id="expToggle" type="button" aria-expanded="false" aria-controls="expMore">
+            <span class="exp-toggle-label">Show more</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+
+          <p class="more-link"><a href="research.html">Earlier research and experimental results <i class="fa-solid fa-arrow-right"></i></a></p>
+        </div>
+      </div>
+
+      <!-- Academic Portfolio: the whole card links to its page -->
+      <div class="section" id="portfolio">
+        <h2 class="section-title">Academic Portfolio</h2>
+        <div class="section-body">
+          <div class="project-grid">
+
+            <div class="project-card">
+              <div class="project-head">
+                <a class="project-title" href="projects.html">Design Projects</a>
+              </div>
+              <p class="project-desc">Wi-Fi 6 baseband amplifier and filter, photovoltaic buck converter, LCD driver, and FPGA design.</p>
+            </div>
+
+            <div class="project-card">
+              <div class="project-head">
+                <a class="project-title" href="coursework.html">Coursework</a>
+              </div>
+              <p class="project-desc">UC Berkeley and SUSTech courses, with semesters, instructors, and grades.</p>
+            </div>
+
+            <div class="project-card featured">
+              <div class="project-head">
+                <a class="project-title" href="work.html">CV &amp; Transcripts</a>
+              </div>
+              <p class="project-desc">Academic CV and official transcripts from UC Berkeley and SUSTech.</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Honors -->
+      <div class="section" id="awards">
+        <h2 class="section-title">Honors</h2>
+        <div class="section-body">
+          <div class="awards-grid">
+            <div class="award-item">
+              <span class="award-icon">🏅</span>
+              <div class="award-text"><strong>Outstanding Student Scholarship, Second Prize</strong> · SUSTech, 2023 and 2024</div>
+            </div>
+            <div class="award-item">
+              <span class="award-icon">🎨</span>
+              <div class="award-text"><strong>Material Art Competition, Second Prize</strong> · 2022</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Photos -->
+      <div class="section" id="photos">
+        <h2 class="section-title">Photos</h2>
+        <div class="section-body">
+          <div class="photo-grid">
+            <figure>
+              <img src="assets/img/photos/razavi.jpg" alt="Haoyang Li with Behzad Razavi at ISSCC" loading="lazy">
+              <figcaption>With Prof. Behzad Razavi at ISSCC 2025.</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/photos/osama.jpg" alt="Haoyang Li with friends and Prof. Osama Shana’a at Berkeley" loading="lazy">
+              <figcaption>With Victor Zhang, Yuntian Zhang, and Prof. Osama Shana’a at Berkeley.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <footer class="site-footer">
+      <p>
+        &copy; 2026 Haoyang Li. All rights reserved.
+        <br>
+        <span class="template-credit"><a href="https://github.com/wzsyyh/luka-homepage-template">Luka Homepage Template</a> by <a href="https://wzsyyh.github.io/">Yuheng Yang</a></span>
+      </p>
+    </footer>
+  </div>
+
+  <script src="assets/js/scale.fix.js"></script>
+  <script src="assets/js/theme.js"></script>
+  <script>
+    (function() {
+      // Intersection Observer for fade-in animations
+      const sections = document.querySelectorAll('.section');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1 });
+
+        sections.forEach(function(el) {
+          observer.observe(el);
+        });
+      } else {
+        sections.forEach(function(el) {
+          el.classList.add('visible');
+        });
+      }
+
+      // Experience: only the latest entry is shown until expanded
+      const expList = document.getElementById('expList');
+      const expToggle = document.getElementById('expToggle');
+      if (expList && expToggle) {
+        const expLabel = expToggle.querySelector('.exp-toggle-label');
+        const expHiddenCount = expList.querySelectorAll('.exp-more .experience-item').length;
+
+        function setExpanded(expanded) {
+          expList.classList.toggle('collapsed', !expanded);
+          expToggle.setAttribute('aria-expanded', expanded);
+          expLabel.textContent = expanded ? 'Show less' : 'Show ' + expHiddenCount + ' more';
+        }
+
+        setExpanded(false);
+        expToggle.addEventListener('click', () => {
+          setExpanded(expList.classList.contains('collapsed'));
+        });
+      }
+
+      // Sidebar nav: highlight the section currently being read
+      const navLinks = Array.from(document.querySelectorAll('.side-nav a'));
+      const navTargets = navLinks.map((a) => document.querySelector(a.getAttribute('href')));
+      let ticking = false;
+
+      function updateActiveNav() {
+        ticking = false;
+        let current = 0;
+        navTargets.forEach((el, i) => {
+          if (el && el.getBoundingClientRect().top <= 140) current = i;
+        });
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
+          current = navTargets.length - 1;
+        }
+        navLinks.forEach((a, i) => a.classList.toggle('active', i === current));
+      }
+
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(updateActiveNav);
+        }
+      }, { passive: true });
+      updateActiveNav();
+    })();
+  </script>
+
+</body>
+
+</html>
