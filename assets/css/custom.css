@@ -80,6 +80,18 @@ body.theme-luka .award-year {
   white-space: nowrap;
 }
 
+/* --- Home: publications, venue line between authors and links --- */
+body.theme-luka .publications ol.bibliography li .author {
+  margin-bottom: 4px;
+}
+
+body.theme-luka .publications ol.bibliography li .venue {
+  font-size: 14px;
+  font-style: italic;
+  color: var(--luka-secondary);
+  margin-bottom: 10px;
+}
+
 /* --- Home: photos --- */
 body.theme-luka .photo-grid {
   display: grid;
