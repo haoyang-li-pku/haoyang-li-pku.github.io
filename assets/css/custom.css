@@ -49,7 +49,7 @@ body.theme-luka .exp-period {
   text-align: right;
 }
 
-body.theme-luka .exp-detail.exp-role {
+body.theme-luka .exp-detail.exp-org {
   font-weight: 500;
   color: var(--luka-text);
 }
