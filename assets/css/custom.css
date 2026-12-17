@@ -317,6 +317,55 @@ body.theme-luka .nav-left a {
   }
 }
 
+/* Phones: keep all four links and the theme button on one line */
+@media (max-width: 420px) {
+  body.theme-luka .nav-container {
+    padding: 0 10px;
+    gap: 6px;
+  }
+
+  body.theme-luka .nav-left a {
+    font-size: 15px;
+  }
+
+  body.theme-luka .nav-right {
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  body.theme-luka .nav-right::-webkit-scrollbar {
+    display: none;
+  }
+
+  body.theme-luka .nav-right .nav-link {
+    font-size: 12.5px;
+    padding: 6px 5px;
+    white-space: nowrap;
+  }
+
+  body.theme-luka .nav-right .theme-toggle {
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 380px) {
+  body.theme-luka .nav-left a {
+    font-size: 14px;
+  }
+
+  body.theme-luka .nav-right .nav-link {
+    font-size: 12px;
+    padding: 6px 4px;
+  }
+
+  body.theme-luka .nav-right .theme-toggle {
+    width: 28px;
+  }
+}
+
 @media (max-width: 600px) {
   body.theme-luka .photo-grid,
   body.page-blog .figure-pair .figure-images {
